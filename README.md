@@ -41,6 +41,7 @@ Embodied AI represents a paradigm shift in artificial intelligence research, emp
 - Cognitive Development  
 
 ### Key Resources for Beginners  
+- [Awesome Embodied AI by BotsTest](https://github.com/fendouai/awesome-embodied-ai) - English and Chinese guide to robotics hardware, software, models, datasets and benchmarks
 - [Introduction to Embodied AI](link) - A comprehensive overview  
 - [Embodied AI Tutorial](link) - Step-by-step guide  
 - [Basic Concepts and Principles](link) - Fundamental theories
