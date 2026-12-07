@@ -44,6 +44,7 @@ Embodied AI represents a paradigm shift in artificial intelligence research, emp
 - [Introduction to Embodied AI](link) - A comprehensive overview  
 - [Embodied AI Tutorial](link) - Step-by-step guide  
 - [Basic Concepts and Principles](link) - Fundamental theories
+- [Entropy Robot](https://entropyrobot.com) - French-language humanoid robot directory with configuration details, manufacturers and source links.
 
 ## Papers  
 
